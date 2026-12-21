@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NexBooking — Por qué automatizar tus reservas y cómo funciona</title>
+    <meta
+      name="description"
+      content="Guía visual paso a paso del sistema de agendamiento NexBooking y por qué todo negocio necesita automatizar sus reservas."
+    />
+    <link rel="icon" type="image/png" href="./assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="container topbar-inner">
+          <div class="brand-group">
+            <a href="#inicio" aria-label="NexBooking inicio">
+              <img src="./assets/logo.png" alt="NexBooking" class="brand-logo-img" />
+            </a>
+            <span class="demo-pill">
+              <span class="demo-pill-dot" aria-hidden="true"></span>
+              GUÍA VISUAL · RESERVAS AUTOMATIZADAS
+            </span>
+          </div>
+
+          <div class="topbar-actions">
+            <a href="#flujo-cliente" class="btn btn-secondary btn-sm">Ver paso a paso</a>
+            <a href="#panel-admin" class="btn btn-primary btn-sm">Explorar panel admin</a>
+          </div>
+        </div>
+
+        <div class="public-subnav">
+          <div class="container public-subnav-inner">
+            <nav class="subnav-links" aria-label="Secciones de la guía">
+              <a href="#inicio" class="subnav-link is-active">Inicio</a>
+              <a href="#por-que-automatizar" class="subnav-link">Por qué automatizar</a>
+              <a href="#flujo-cliente" class="subnav-link">Cómo funciona (6 pasos)</a>
+              <a href="#panel-admin" class="subnav-link">Panel administrativo</a>
+              <a href="#comparativa" class="subnav-link">Comparativa y ahorro</a>
+            </nav>
+            <span class="subnav-tagline">
+              A NovinhoDev demo project · Reservations made simple.
+            </span>
+          </div>
+        </div>
+      </header>
+
+      <main class="public-main">
+        <div class="container">
+          <!-- Hero -->
+          <section id="inicio" class="hero-card" aria-labelledby="hero-heading">
+            <div>
+              <div class="hero-eyebrow">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z" />
+                </svg>
+                <span>NexBooking · Automatización para negocios de servicios</span>
+              </div>
+              <h1 id="hero-heading" class="hero-title">
+                Tu agenda abierta <span class="hero-title-accent">24/7</span>, sin perder clientes ni tiempo en chats.
+              </h1>
+              <p class="hero-description">
+                Hoy, cualquier negocio que atiende por citas necesita —o funciona muchísimo mejor con—
+                un sistema de reservas automatizado. En lugar de responder uno a uno por WhatsApp o
+                anotar en cuadernos, tus clientes eligen servicio, día y horario libre en segundos,
+                y tu equipo controla toda la operación desde un panel claro.
+              </p>
+              <div class="hero-actions">
+                <a href="#flujo-cliente" class="btn btn-primary">
+                  Ver cómo funciona con capturas
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="#por-que-automatizar" class="btn btn-secondary">
+                  ¿Por qué automatizar?
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-steps-preview" aria-label="Ventajas inmediatas">
+              <div class="hero-step-item">
+                <span class="hero-step-num">1</span>
+                <div class="hero-step-text">
+                  <strong>Atención continua sin intervención manual</strong>
+                  <span>Recibe reservas de noche, feriados o fines de semana sin estar conectado.</span>
+                </div>
+              </div>
+              <div class="hero-step-item">
+                <span class="hero-step-num">2</span>
+                <div class="hero-step-text">
+                  <strong>Disponibilidad real calculada al instante</strong>
+                  <span>Cada turno ocupado se bloquea solo; imposible vender dos veces la misma hora.</span>
+                </div>
+              </div>
+              <div class="hero-step-item">
+                <span class="hero-step-num">3</span>
+                <div class="hero-step-text">
+                  <strong>Control total en el panel administrativo</strong>
+                  <span>Métricas, calendario semanal, clientes y servicios sincronizados en vivo.</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Hero Screenshot Preview -->
+          <div class="showcase-frame">
+            <div class="browser-chrome">
+              <div class="browser-dots" aria-hidden="true">
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+              </div>
+              <span class="browser-url">nexbooking.app · Vista pública principal</span>
+              <span style="font-size: 0.74rem; color: var(--text-muted);">Captura real del proyecto</span>
+            </div>
+            <button
+              type="button"
+              class="screenshot-trigger"
+              data-lightbox-index="0"
+              aria-label="Ampliar captura de la pantalla principal de NexBooking"
+            >
+              <img
+                src="./assets/capturas/01-hero-inicio.png"
+                alt="Pantalla inicial de NexBooking mostrando el encabezado, la portada y el inicio del asistente de reservas"
+              />
+              <span class="screenshot-zoom-hint">Clic para ampliar captura</span>
+            </button>
+          </div>
+
+          <!-- Key Business Impact KPIs -->
+          <div class="kpi-grid" aria-label="Impacto de automatizar reservas">
+            <div class="kpi-card">
+              <span class="kpi-label">Disponibilidad para el cliente</span>
+              <span class="kpi-value">24 / 7</span>
+              <span class="kpi-delta">Reserva cuando decide comprar, no solo en horario de oficina</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Errores de doble reserva</span>
+              <span class="kpi-value">0%</span>
+              <span class="kpi-delta">Bloqueo automático según duración real del servicio</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Pasos para agendar</span>
+              <span class="kpi-value">6 pasos</span>
+              <span class="kpi-delta">Flujo guiado en menos de 1 minuto desde móvil o PC</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Sincronización con Admin</span>
+              <span class="kpi-value">Inmediata</span>
+              <span class="kpi-delta">Cada cita aparece al instante en Resumen, Lista y Calendario</span>
+            </div>
+          </div>
+
+          <!-- Section: Why Automate -->
+          <section id="por-que-automatizar" class="section-block" aria-labelledby="why-heading">
+            <div class="section-header">
+              <div>
+                <div class="section-eyebrow">Ventaja competitiva</div>
+                <h2 id="why-heading" class="section-heading">
+                  Por qué todo negocio necesita (o rinde mucho mejor con) reservas automatizadas
+                </h2>
+                <p class="section-subheading">
+                  Coordinar citas manualmente parece manejable al principio, pero cuando el negocio
+                  crece se convierte en un cuello de botella silencioso: mensajes sin responder,
+                  clientes que se enfrían, huecos mal aprovechados y desgaste operativo.
+                </p>
+              </div>
+            </div>
+
+            <div class="benefits-grid">
+              <article class="benefit-card">
+                <div class="benefit-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 2" />
+                  </svg>
+                </div>
+                <h3 class="benefit-title">No pierdas clientes fuera de horario</h3>
+                <p class="benefit-desc">
+                  Gran parte de los clientes busca servicios después del trabajo o en fin de semana.
+                  Si tienen que esperar a mañana para que les respondas por chat, pueden reservar en
+                  la competencia.
+                </p>
+              </article>
+
+              <article class="benefit-card">
+                <div class="benefit-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 11l3 3L22 4" />
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                  </svg>
+                </div>
+                <h3 class="benefit-title">Cero superposiciones ni olvidos</h3>
+                <p class="benefit-desc">
+                  A diferencia de un cuaderno o planilla manual, el sistema conoce la duración de cada
+                  servicio (30, 60 o 90 min) y nunca ofrece un bloque que choque con otra reserva.
+                </p>
+              </article>
+
+              <article class="benefit-card">
+                <div class="benefit-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                  </svg>
+                </div>
+                <h3 class="benefit-title">Adiós al ida y vuelta de mensajes</h3>
+                <p class="benefit-desc">
+                  Elimina decenas de conversaciones repetitivas de <em>"¿qué hora tienes libre?"</em>.
+                  El cliente ve exactamente lo disponible y confirma por su cuenta.
+                </p>
+              </article>
+
+              <article class="benefit-card">
+                <div class="benefit-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="4" width="18" height="18" rx="2" />
+                    <path d="M16 2v4M8 2v4M3 10h18" />
+                  </svg>
+                </div>
+                <h3 class="benefit-title">Agenda centralizada y filtrable</h3>
+                <p class="benefit-desc">
+                  Todo el equipo ve la misma información: qué citas están pendientes, confirmadas,
+                  completadas o canceladas, sin depender del celular de una sola persona.
+                </p>
+              </article>
+
+              <article class="benefit-card">
+                <div class="benefit-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </div>
+                <h3 class="benefit-title">Base ordenada de clientes</h3>
+                <p class="benefit-desc">
+                  Cada reserva registra nombre, correo y teléfono de forma consistente, permitiéndote
+                  identificar clientes recurrentes y consultar su historial en segundos.
+                </p>
+              </article>
+
+              <article class="benefit-card">
+                <div class="benefit-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 20V10M12 20V4M6 20v-6" />
+                  </svg>
+                </div>
+                <h3 class="benefit-title">Imagen profesional y métricas reales</h3>
+                <p class="benefit-desc">
+                  Un flujo limpio con código de confirmación inmediato transmite seriedad desde el
+                  primer clic y te muestra qué servicios y días generan mayor demanda.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <!-- Section: Interactive 6-Step Client Booking Flow -->
+          <section id="flujo-cliente" class="section-block" aria-labelledby="flow-heading">
+            <div class="section-header">
+              <div>
+                <div class="section-eyebrow">Experiencia del cliente</div>
+                <h2 id="flow-heading" class="section-heading">
+                  Cómo funciona el agendamiento en 6 pasos guiados
+                </h2>
+                <p class="section-subheading">
+                  Haz clic en cada paso del asistente o navega por las capturas reales para ver cómo
+                  NexBooking convierte una visita en una reserva confirmada sin fricción.
+                </p>
+              </div>
+            </div>
+
+            <!-- Interactive Stepper mirroring NexBooking -->
+            <div class="stepper-bar" role="tablist" aria-label="Pasos del sistema de agendamiento">
+              <button type="button" class="stepper-item is-current" role="tab" aria-selected="true">
+                <span class="stepper-dot">1</span>
+                <span class="stepper-label">Servicio</span>
+              </button>
+              <button type="button" class="stepper-item" role="tab" aria-selected="false">
+                <span class="stepper-dot">2</span>
+                <span class="stepper-label">Fecha</span>
+              </button>
+              <button type="button" class="stepper-item" role="tab" aria-selected="false">
+                <span class="stepper-dot">3</span>
+                <span class="stepper-label">Horario</span>
+              </button>
+              <button type="button" class="stepper-item" role="tab" aria-selected="false">
+                <span class="stepper-dot">4</span>
+                <span class="stepper-label">Datos</span>
+              </button>
+              <button type="button" class="stepper-item" role="tab" aria-selected="false">
+                <span class="stepper-dot">5</span>
+                <span class="stepper-label">Revisar</span>
+              </button>
+              <button type="button" class="stepper-item" role="tab" aria-selected="false">
+                <span class="stepper-dot">6</span>
+                <span class="stepper-label">Confirmación</span>
+              </button>
+            </div>
+
+            <div class="walkthrough-stage">
+              <div class="showcase-frame" style="margin-top: 0;">
+                <div class="browser-chrome">
+                  <div class="browser-dots" aria-hidden="true">
+                    <span class="browser-dot"></span>
+                    <span class="browser-dot"></span>
+                    <span class="browser-dot"></span>
+                  </div>
+                  <span id="walkthrough-url" class="browser-url">nexbooking.app/reservas · paso-1</span>
+                  <span style="font-size: 0.74rem; color: var(--text-muted);">Vista cliente</span>
+                </div>
+                <button
+                  id="walkthrough-trigger"
+                  type="button"
+                  class="screenshot-trigger"
+                  data-lightbox-index="1"
+                  aria-label="Ampliar captura del paso actual"
+                >
+                  <img
+                    id="walkthrough-img"
+                    src="./assets/capturas/02-paso1-servicio.png"
+                    alt="Paso 1 del asistente de reservas"
+                  />
+                  <span class="screenshot-zoom-hint">Ampliar captura</span>
+                </button>
+              </div>
+
+              <aside class="walkthrough-info" aria-live="polite">
+                <div>
+                  <span id="walkthrough-badge" class="badge badge-pending">Paso 1 de 6 · Servicio</span>
+                </div>
+                <h3 id="walkthrough-title" style="font-size: 1.2rem; font-weight: 600;">
+                  1. Elegir servicio con duración y precio claros
+                </h3>
+                <p id="walkthrough-desc" style="font-size: 0.9rem; color: var(--text-secondary);"></p>
+                <ul id="walkthrough-points" class="walkthrough-points"></ul>
+
+                <div class="walkthrough-nav">
+                  <button id="walkthrough-prev" type="button" class="btn btn-secondary btn-sm">
+                    ← Paso anterior
+                  </button>
+                  <button id="walkthrough-next" type="button" class="btn btn-primary btn-sm">
+                    Siguiente paso →
+                  </button>
+                </div>
+              </aside>
+            </div>
+
+            <!-- All 6 Steps Visual Overview Grid -->
+            <div class="steps-gallery" aria-label="Galería completa de los 6 pasos">
+              <article class="gallery-card">
+                <button type="button" class="screenshot-trigger" data-lightbox-index="1" aria-label="Ver captura Paso 1">
+                  <img src="./assets/capturas/02-paso1-servicio.png" alt="Paso 1: Elegir servicio" />
+                </button>
+                <div class="gallery-card-body">
+                  <span class="gallery-step-tag">Paso 1</span>
+                  <h3 class="gallery-card-title">Elección de servicio</h3>
+                  <p class="gallery-card-desc">Duración y tarifa transparentes; actualiza el resumen lateral en vivo.</p>
+                </div>
+              </article>
+
+              <article class="gallery-card">
+                <button type="button" class="screenshot-trigger" data-lightbox-index="2" aria-label="Ver captura Paso 2">
+                  <img src="./assets/capturas/03-paso2-fecha.png" alt="Paso 2: Elegir fecha" />
+                </button>
+                <div class="gallery-card-body">
+                  <span class="gallery-step-tag">Paso 2</span>
+                  <h3 class="gallery-card-title">Calendario con bloqueo automático</h3>
+                  <p class="gallery-card-desc">Deshabilita días pasados, cerrados o sin cupos disponibles.</p>
+                </div>
+              </article>
+
+              <article class="gallery-card">
+                <button type="button" class="screenshot-trigger" data-lightbox-index="3" aria-label="Ver captura Paso 3">
+                  <img src="./assets/capturas/04-paso3-horario.png" alt="Paso 3: Elegir horario" />
+                </button>
+                <div class="gallery-card-body">
+                  <span class="gallery-step-tag">Paso 3</span>
+                  <h3 class="gallery-card-title">Horarios libres al instante</h3>
+                  <p class="gallery-card-desc">Solo ofrece bloques compatibles con la duración y la agenda real.</p>
+                </div>
+              </article>
+
+              <article class="gallery-card">
+                <button type="button" class="screenshot-trigger" data-lightbox-index="4" aria-label="Ver captura Paso 4">
+                  <img src="./assets/capturas/05-paso4-datos.png" alt="Paso 4: Datos del cliente" />
+                </button>
+                <div class="gallery-card-body">
+                  <span class="gallery-step-tag">Paso 4</span>
+                  <h3 class="gallery-card-title">Datos de contacto validados</h3>
+                  <p class="gallery-card-desc">Registra nombre, correo y teléfono sin errores de tipeo.</p>
+                </div>
+              </article>
+
+              <article class="gallery-card">
+                <button type="button" class="screenshot-trigger" data-lightbox-index="5" aria-label="Ver captura Paso 5">
+                  <img src="./assets/capturas/06-paso5-resumen.png" alt="Paso 5: Revisar reserva" />
+                </button>
+                <div class="gallery-card-body">
+                  <span class="gallery-step-tag">Paso 5</span>
+                  <h3 class="gallery-card-title">Revisión previa editable</h3>
+                  <p class="gallery-card-desc">Permite ajustar servicio, horario o contacto antes de confirmar.</p>
+                </div>
+              </article>
+
+              <article class="gallery-card">
+                <button type="button" class="screenshot-trigger" data-lightbox-index="6" aria-label="Ver captura Paso 6">
+                  <img src="./assets/capturas/07-paso6-confirmacion.png" alt="Paso 6: Confirmación inmediata" />
+                </button>
+                <div class="gallery-card-body">
+                  <span class="gallery-step-tag">Paso 6</span>
+                  <h3 class="gallery-card-title">Código único y bloqueo del turno</h3>
+                  <p class="gallery-card-desc">Emite código demo y sincroniza la cita con el panel administrativo.</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Section: Admin Panel Showcase -->
+          <section id="panel-admin" class="section-block" aria-labelledby="admin-heading">
+            <div class="section-header">
+              <div>
+                <div class="section-eyebrow">Gestión del negocio</div>
+                <h2 id="admin-heading" class="section-heading">
+                  Del otro lado: un panel administrativo pensado para ahorrar horas
+                </h2>
+                <p class="section-subheading">
+                  Cada reserva que hace un cliente aparece al instante en el área de Administración.
+                  Explora las vistas reales de operación diaria:
+                </p>
+              </div>
+            </div>
+
+            <div class="admin-showcase-grid">
+              <div class="admin-tabs-panel" role="tablist" aria-label="Vistas del panel administrativo">
+                <button type="button" class="admin-nav-item is-active" data-admin-tab="resumen" role="tab" aria-selected="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="3" y="3" width="7" height="9" rx="1" />
+                    <rect x="14" y="3" width="7" height="5" rx="1" />
+                    <rect x="14" y="12" width="7" height="9" rx="1" />
+                    <rect x="3" y="16" width="7" height="5" rx="1" />
+                  </svg>
+                  <span>Resumen y KPIs</span>
+                </button>
+                <button type="button" class="admin-nav-item" data-admin-tab="reservas" role="tab" aria-selected="false">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01" />
+                  </svg>
+                  <span>Gestión de Reservas</span>
+                </button>
+                <button type="button" class="admin-nav-item" data-admin-tab="calendario" role="tab" aria-selected="false">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2" />
+                    <path d="M16 2v4M8 2v4M3 10h18" />
+                  </svg>
+                  <span>Calendario Semanal</span>
+                </button>
+                <button type="button" class="admin-nav-item" data-admin-tab="servicios" role="tab" aria-selected="false">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="2" y="7" width="20" height="14" rx="2" />
+                    <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+                  </svg>
+                  <span>Catálogo de Servicios</span>
+                </button>
+              </div>
+
+              <div class="admin-view-detail">
+                <div class="browser-chrome">
+                  <div class="browser-dots" aria-hidden="true">
+                    <span class="browser-dot"></span>
+                    <span class="browser-dot"></span>
+                    <span class="browser-dot"></span>
+                  </div>
+                  <span id="admin-url" class="browser-url">nexbooking.app/admin/resumen</span>
+                  <span style="font-size: 0.74rem; color: var(--text-muted);">Panel interno</span>
+                </div>
+                <button
+                  id="admin-trigger"
+                  type="button"
+                  class="screenshot-trigger"
+                  data-lightbox-index="7"
+                  aria-label="Ampliar captura del panel administrativo"
+                >
+                  <img
+                    id="admin-img"
+                    src="./assets/capturas/08-admin-dashboard.png"
+                    alt="Panel administrativo de NexBooking"
+                  />
+                  <span class="screenshot-zoom-hint">Clic para ampliar captura</span>
+                </button>
+                <div class="admin-view-caption">
+                  <h3 id="admin-title" style="font-size: 1.1rem; font-weight: 600;"></h3>
+                  <p id="admin-desc" style="font-size: 0.9rem; color: var(--text-secondary);"></p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Section: Comparison & Interactive Time-Saved Calculator -->
+          <section id="comparativa" class="section-block" aria-labelledby="compare-heading">
+            <div class="section-header">
+              <div>
+                <div class="section-eyebrow">Antes y después</div>
+                <h2 id="compare-heading" class="section-heading">
+                  Agendar a mano vs. Sistema automatizado
+                </h2>
+                <p class="section-subheading">
+                  La diferencia entre atender mensajes todo el día y tener un proceso predecible,
+                  profesional y escalable.
+                </p>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Aspecto del negocio</th>
+                    <th>Agenda manual (WhatsApp / cuaderno)</th>
+                    <th>Con sistema automatizado (NexBooking)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Horario de recepción de citas</strong></td>
+                    <td><span class="badge badge-cancelled">Limitado a cuando respondes</span></td>
+                    <td><span class="badge badge-confirmed">Activo 24/7 todo el año</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Riesgo de doble reserva</strong></td>
+                    <td><span class="badge badge-cancelled">Alto por errores o mensajes cruzados</span></td>
+                    <td><span class="badge badge-confirmed">Bloqueo automático por duración</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tiempo invertido por cita</strong></td>
+                    <td>5 a 15 minutos entre preguntas y confirmaciones</td>
+                    <td><strong style="color: var(--accent-beige);">0 minutos</strong> de coordinación manual</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Visibilidad de métricas y clientes</strong></td>
+                    <td>Difícil de medir; datos dispersos en chats</td>
+                    <td>Dashboard con KPIs, historial y filtros al instante</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Experiencia percibida por el cliente</strong></td>
+                    <td>Espera respuesta y no sabe qué horarios quedan</td>
+                    <td>Elige y confirma en 6 pasos con código inmediato</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Interactive ROI / Time Saved Calculator -->
+            <div class="surface-card" style="margin-top: var(--space-8);">
+              <div class="roi-grid">
+                <div style="display: grid; gap: var(--space-4);">
+                  <div>
+                    <span class="section-eyebrow" style="margin-bottom: 4px;">Calculadora estimada</span>
+                    <h3 style="font-size: 1.25rem; font-weight: 600;">
+                      ¿Cuánto tiempo recupera tu negocio cada mes?
+                    </h3>
+                    <p style="font-size: 0.88rem; color: var(--text-secondary); margin-top: 6px;">
+                      Ajusta el volumen aproximado de tu negocio para estimar las horas operativas y
+                      mensajes repetitivos que ahorras automatizando tus reservas.
+                    </p>
+                  </div>
+
+                  <div class="field-group">
+                    <label for="roi-bookings" class="field-label">
+                      <span>Citas semanales actuales</span>
+                      <strong id="roi-bookings-val" style="color: var(--accent-beige);">25 citas/semana</strong>
+                    </label>
+                    <input id="roi-bookings" class="field-range" type="range" min="5" max="120" value="25" />
+                  </div>
+
+                  <div class="field-group">
+                    <label for="roi-minutes" class="field-label">
+                      <span>Tiempo promedio coordinando cada cita manual</span>
+                      <strong id="roi-minutes-val" style="color: var(--accent-beige);">8 min/cita</strong>
+                    </label>
+                    <input id="roi-minutes" class="field-range" type="range" min="3" max="20" value="8" />
+                  </div>
+                </div>
+
+                <div style="display: grid; gap: var(--space-4);">
+                  <div class="roi-results">
+                    <div class="roi-stat-box">
+                      <span id="roi-hours" class="roi-stat-val">14.4 hs</span>
+                      <span class="roi-stat-label">Horas de gestión ahorradas al mes</span>
+                    </div>
+                    <div class="roi-stat-box">
+                      <span id="roi-messages" class="roi-stat-val">540</span>
+                      <span class="roi-stat-label">Mensajes de ida y vuelta evitados</span>
+                    </div>
+                    <div class="roi-stat-box">
+                      <span id="roi-afterhours" class="roi-stat-val">~38</span>
+                      <span class="roi-stat-label">Citas estimadas captadas fuera de horario</span>
+                    </div>
+                    <div class="roi-stat-box">
+                      <span id="roi-monthly" class="roi-stat-val">108</span>
+                      <span class="roi-stat-label">Reservas mensuales organizadas en panel</span>
+                    </div>
+                  </div>
+                  <div class="demo-notice">
+                    <span>
+                      Incluso en negocios pequeños, recuperar más de 10 horas al mes te permite
+                      dedicar ese tiempo a atender mejor a tus clientes o hacer crecer tus ventas.
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Final CTA Banner -->
+          <section class="section-block" aria-label="Cierre promocional">
+            <div class="surface-card" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-5); border-color: var(--accent-beige-border);">
+              <div style="max-width: 62ch;">
+                <h2 class="section-heading" style="font-size: 1.5rem;">
+                  Haz que reservar con tu negocio sea tan simple como un clic.
+                </h2>
+                <p style="margin-top: 8px; font-size: 0.94rem; color: var(--text-secondary);">
+                  Un sistema automatizado trabaja contigo todos los días, ordena tu calendario y
+                  mejora la experiencia de cada persona que quiere contratar tus servicios.
+                </p>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: var(--space-3);">
+                <a href="#flujo-cliente" class="btn btn-primary">Repasar los 6 pasos</a>
+                <a href="#inicio" class="btn btn-secondary">Volver arriba</a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <!-- Footer -->
+      <footer class="app-footer">
+        <div class="container footer-inner">
+          <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+            <img src="./assets/logo.png" alt="NexBooking" style="height: 18px; width: auto; opacity: 0.9;" />
+            <span>· Reservations made simple.</span>
+          </div>
+          <div>
+            Página estática informativa · Misma identidad visual de NexBooking (#101010 / #191919 / #E6D5B8)
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Lightbox Modal for Full-Resolution Screenshots -->
+    <div id="lightbox-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div>
+            <h3 id="lightbox-title" style="font-size: 1.05rem; font-weight: 600;"></h3>
+            <p id="lightbox-caption" style="font-size: 0.84rem; color: var(--text-secondary); margin-top: 2px;"></p>
+          </div>
+          <button id="lightbox-close" type="button" class="btn btn-secondary btn-sm" aria-label="Cerrar vista ampliada">
+            Cerrar ✕
+          </button>
+        </div>
+        <img id="lightbox-img" class="modal-img" src="" alt="" />
+        <div class="modal-footer">
+          <span id="lightbox-counter" style="font-size: 0.82rem; color: var(--text-muted);">1 / 11</span>
+          <div style="display: flex; gap: 0.5rem;">
+            <button id="lightbox-prev" type="button" class="btn btn-secondary btn-sm">← Anterior</button>
+            <button id="lightbox-next" type="button" class="btn btn-primary btn-sm">Siguiente →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
